@@ -11,6 +11,6 @@ To reduce compile time memory usage, reducing the file size is key:
 * Remove any comments
 * Uses much shorter variable names - even down to single characters
 
-If using the Mu Python editor, it does have the option to minimize the script before upload. This is available by clicking on the cog icon in the lower right corner to open the Mu Administrator settings. Under BBC Micro:bit Settings choose "Minify python code before flashing".
+If using the [Mu Python editor](https://codewith.mu/), it does have the option to minimize the script before upload. This is available by clicking on the cog icon in the lower right corner to open the Mu Administrator settings. Under BBC Micro:bit Settings choose "Minify python code before flashing".
 
 There are many more options which can be found in the Micropython [docs](https://docs.micropython.org/en/latest/reference/constrained.html)
