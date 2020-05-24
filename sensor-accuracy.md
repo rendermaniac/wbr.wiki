@@ -1,1 +1,3 @@
-http://webcache.googleusercontent.com/search?q=cache%3Ahttp%3A%2F%2Felectronics-from-t.blogspot.com%2F2016%2F02%2Flps25h-vs-ms5611-vs-bmp180.html&rlz=1C1CHBF_en-GBAU895AU895&oq=cache%3Ahttp%3A%2F%2Felectronics-from-t.blogspot.com%2F2016%2F02%2Flps25h-vs-ms5611-vs-bmp180.html&aqs=chrome..69i57j69i58.2873j0j8&sourceid=chrome&ie=UTF-8
+Comparison of different barometric chips:
+
+http://electronics-from-t.blogspot.com/2016/02/lps25h-vs-ms5611-vs-bmp180.html
