@@ -2,7 +2,13 @@
 
 As an experiment I wanted to see if the BM280 sensor can keep a stable ground level result. We can see from the plot that it wonders quite wildly. 
 
-Comparing barometric and hyposometric equations
+# Comparing barometric and hyposometric equations
+
+https://physics.stackexchange.com/questions/333475/how-to-calculate-altitude-from-current-temperature-and-pressure
+
+https://keisan.casio.com/has10/SpecExec.cgi?id=system/2006/1224585971
+
+Both of these break down over an altitude of about 9km. I don't think we will need to worry about that for a while!
 
 Effects of filtering
 
