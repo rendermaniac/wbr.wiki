@@ -17,7 +17,7 @@ If using the [Mu Python editor](https://codewith.mu/), it does have the option t
 
 There are many more options which can be found in the Micropython [docs](https://docs.micropython.org/en/latest/reference/constrained.html)
 
-I have noticed that memory errors can appear at random. Often you flash the Micro:bit with a program, run it, then flash it again after you have removed some code, and you get memory errors.
+I have noticed that memory errors can appear at random. Often you flash the Micro:bit with a program, run it, then flash it again after you have removed some code, and you get memory errors. I cannot explain this.
 
 # Disk Size
 
