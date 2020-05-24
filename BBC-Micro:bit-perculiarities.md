@@ -30,6 +30,7 @@ The storage space is also not directly accessible when connected to a PC by USB.
 Ultimately using better hardware is the answer to the Micro:bit limitations. Something like the [Adafruit Clue](https://learn.adafruit.com/adafruit-clue) offers several advantages over the Micro:bit, whilst retaining the form factor:
 
 * More powerful processor and memory
+* Even if you have memory problems, you can use precompiled python files
 * A better display for post flight information
 * Built in sensors with a better supported system eg CircuitPython. This also means less weight
 * Files are directly accessible as a USB disk mount
